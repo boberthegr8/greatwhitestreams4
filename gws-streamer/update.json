@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 24,
-  "version_name": "2.12.0",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.12.0/GWS-Streamer-2.12.0.apk",
-  "sha256": "72d2366df534211c075961839cf276c20bebdd1805eb29e0034cbfd85e322ea6",
-  "notes": "New combined VOD tab: featured spotlight, Top 10 Our picks movies and shows, mood collections, Your Night resume, and movie-night collections. Category Hide all/Show all and navigation fixes included."
+  "version_code": 25,
+  "version_name": "2.12.1",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.12.1/GWS-Streamer-2.12.1.apk",
+  "sha256": "f6a4797b24e85edf900354b464bfcf544b8179c6463a7c5ebb2158d2a0715171",
+  "notes": "VOD loading hotfix: catalogue processing moved off the UI thread, prepared discovery reused, and loading errors handled."
 }
