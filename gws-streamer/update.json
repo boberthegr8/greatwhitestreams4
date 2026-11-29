@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 21,
-  "version_name": "2.11.1",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.11.1/GWS-Streamer-2.11.1.apk",
-  "sha256": "d1aa54fe57e6bc3d23ea294adfcfccf0ce1f5cd7d34bd1f17e60bb2fd81606da",
-  "notes": "Live TV guide now shows 2 hours for more readable programme text."
+  "version_code": 24,
+  "version_name": "2.12.0",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.12.0/GWS-Streamer-2.12.0.apk",
+  "sha256": "72d2366df534211c075961839cf276c20bebdd1805eb29e0034cbfd85e322ea6",
+  "notes": "New combined VOD tab: featured spotlight, Top 10 Our picks movies and shows, mood collections, Your Night resume, and movie-night collections. Category Hide all/Show all and navigation fixes included."
 }
