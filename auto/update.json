@@ -1,8 +1,8 @@
 {
-  "versionCode": 100016,
-  "versionName": "5.16",
+  "versionCode": 100017,
+  "versionName": "5.17",
   "apkUrl": "https://raw.githubusercontent.com/boberthegr8/greatwhitestreams4/main/auto/greatwhite-latest.apk",
   "releaseNotes": "Latest Great White Streams TV update.",
   "mandatory": false,
-  "sha256": "a60a21aa95d66d55ff3e26bb9d9874d9a2763978e6cbd07e50969543d81ca3cf"
+  "sha256": "541f8e1622048a6726dab6645dd9b94287089f520dba4ff2ddb0fba3c8ca1626"
 }
