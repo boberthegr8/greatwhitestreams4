@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 25,
-  "version_name": "2.12.1",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.12.1/GWS-Streamer-2.12.1.apk",
-  "sha256": "f6a4797b24e85edf900354b464bfcf544b8179c6463a7c5ebb2158d2a0715171",
-  "notes": "VOD loading hotfix: catalogue processing moved off the UI thread, prepared discovery reused, and loading errors handled."
+  "version_code": 26,
+  "version_name": "2.13.0",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.0/GWS-Streamer-2.13.0.apk",
+  "sha256": "157a42aed470deca5b5e0265b84813f7d9fb22fba897574b4c70011cf9c4ab49",
+  "notes": "TiviMate-style collapsible EPG menus (full-screen guide view), Stremio-style VOD discovery with separate movie and show shelves, and post-update notice."
 }
