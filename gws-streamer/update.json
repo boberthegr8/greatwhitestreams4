@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 26,
-  "version_name": "2.13.0",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.0/GWS-Streamer-2.13.0.apk",
-  "sha256": "157a42aed470deca5b5e0265b84813f7d9fb22fba897574b4c70011cf9c4ab49",
-  "notes": "TiviMate-style collapsible EPG menus (full-screen guide view), Stremio-style VOD discovery with separate movie and show shelves, and post-update notice."
+  "version_code": 28,
+  "version_name": "2.13.2",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.2/GWS-Streamer-2.13.2.apk",
+  "sha256": "89c91a7b5bf6704fb5d71d3b98a6bdeee39f88dfa120657911d0d6abb25da3e4",
+  "notes": "D-pad navigation fixes: reachable Settings, category/menu return from shelves and grids, and restored content focus without resetting scroll. Smaller VOD artwork and existing colours preserved."
 }
