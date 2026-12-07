@@ -1,6 +1,16 @@
 {
-  "status": "started",
+  "status": "finished",
   "runId": "47892437262",
   "runNumber": 20,
-  "commit": "36cb7973e37f29058b936194571bc040d4dbff59"
+  "commit": "36cb7973e37f29058b936194571bc040d4dbff59",
+  "checkout": "success",
+  "started": "success",
+  "java": "success",
+  "signing": "success",
+  "version": "success",
+  "build": "success",
+  "verify": "success",
+  "prepare": "success",
+  "artifact": "success",
+  "publish": "success"
 }
