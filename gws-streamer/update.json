@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 29,
-  "version_name": "2.13.3",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.3/GWS-Streamer-2.13.3.apk",
-  "sha256": "1e30582ffa1a621121be68544e76634cb4dba7e023176760f20a3af9a8ea0263",
-  "notes": "EPG: one Back or LEFT opens categories. Earlier-time browsing remains in the top menu. VOD: fixes remote access to player settings and focus after closing settings."
+  "version_code": 30,
+  "version_name": "2.13.4",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.4/GWS-Streamer-2.13.4.apk",
+  "sha256": "b5b19412264cd253be481664eb774f64e590544cb3c163d02bae48e924cff18f",
+  "notes": "Fixes overlapping EPG text and one-press Back/LEFT return from the guide to categories. Earlier-time browsing remains in the top menu."
 }
