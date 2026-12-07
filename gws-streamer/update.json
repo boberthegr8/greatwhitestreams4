@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 28,
-  "version_name": "2.13.2",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.2/GWS-Streamer-2.13.2.apk",
-  "sha256": "89c91a7b5bf6704fb5d71d3b98a6bdeee39f88dfa120657911d0d6abb25da3e4",
-  "notes": "D-pad navigation fixes: reachable Settings, category/menu return from shelves and grids, and restored content focus without resetting scroll. Smaller VOD artwork and existing colours preserved."
+  "version_code": 29,
+  "version_name": "2.13.3",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.3/GWS-Streamer-2.13.3.apk",
+  "sha256": "1e30582ffa1a621121be68544e76634cb4dba7e023176760f20a3af9a8ea0263",
+  "notes": "EPG: one Back or LEFT opens categories. Earlier-time browsing remains in the top menu. VOD: fixes remote access to player settings and focus after closing settings."
 }
