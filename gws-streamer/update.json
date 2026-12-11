@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 31,
-  "version_name": "2.13.5",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.5/GWS-Streamer-2.13.5.apk",
-  "sha256": "5f31199e9a266e812b7e9a227fe9d84f3111d998e702b1aedff2cd5186bd6d89",
-  "notes": "Adds a Live Sports section in the sidebar that isolates sports categories, channels and guide listings (All Sports and Live Now views). Live TV is unchanged."
+  "version_code": 32,
+  "version_name": "2.13.6",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.6/GWS-Streamer-2.13.6.apk",
+  "sha256": "5a64ab7433870fc4649094b776dd40d8ad7623bdb401ab53e3693f4e10631bd1",
+  "notes": "Free TV is now hidden until you install it from Settings, and the Free TV channel lists were rebuilt: dead or unplayable channels are checked and hidden, working ones are listed first, and there is a Recheck option in Settings."
 }
