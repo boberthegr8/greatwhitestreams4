@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 30,
-  "version_name": "2.13.4",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.4/GWS-Streamer-2.13.4.apk",
-  "sha256": "b5b19412264cd253be481664eb774f64e590544cb3c163d02bae48e924cff18f",
-  "notes": "Fixes overlapping EPG text and one-press Back/LEFT return from the guide to categories. Earlier-time browsing remains in the top menu."
+  "version_code": 31,
+  "version_name": "2.13.5",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.5/GWS-Streamer-2.13.5.apk",
+  "sha256": "5f31199e9a266e812b7e9a227fe9d84f3111d998e702b1aedff2cd5186bd6d89",
+  "notes": "Adds a Live Sports section in the sidebar that isolates sports categories, channels and guide listings (All Sports and Live Now views). Live TV is unchanged."
 }
