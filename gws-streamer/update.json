@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 35,
-  "version_name": "2.13.9",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.9/GWS-Streamer-2.13.9.apk",
-  "sha256": "da1e2815e9a29c6fc62271baf97488a17aedb3e53441cb86b1c62d531ba62f51",
-  "notes": "Free TV now groups channels by source, and installing Free TV in Settings also unlocks Free VOD from Pluto TV and Internet Archive inside Movies and TV Shows. Active paid login required."
+  "version_code": 36,
+  "version_name": "2.13.10",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.10/GWS-Streamer-2.13.10.apk",
+  "sha256": "91a71858d1a9dd11352681ebf808eac8b05e7a850701cc8252683501384b12c6",
+  "notes": "Added an Android Settings shortcut under Settings -> Device for quick access to TV Wi-Fi, Bluetooth, and system settings."
 }
