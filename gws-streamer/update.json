@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 32,
-  "version_name": "2.13.6",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.6/GWS-Streamer-2.13.6.apk",
-  "sha256": "5a64ab7433870fc4649094b776dd40d8ad7623bdb401ab53e3693f4e10631bd1",
-  "notes": "Free TV is now hidden until you install it from Settings, and the Free TV channel lists were rebuilt: dead or unplayable channels are checked and hidden, working ones are listed first, and there is a Recheck option in Settings."
+  "version_code": 33,
+  "version_name": "2.13.7",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.7/GWS-Streamer-2.13.7.apk",
+  "sha256": "383904ce0c4e0119027e753a3ea75ae43d270f2343afb62a9eb70ecc2a5966e9",
+  "notes": "Free TV now has thousands more free channels from Pluto TV, Samsung TV Plus, Plex, Roku and Tubi, with a source filter. If you already installed Free TV, tap Reinstall in Settings to get the new sources."
 }
