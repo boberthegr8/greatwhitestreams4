@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 34,
-  "version_name": "2.13.8",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.8/GWS-Streamer-2.13.8.apk",
-  "sha256": "7daf3dec1835c347b390b78c1385d206aab3efab2499a3540c7861b574e86e73",
-  "notes": "Cleaned up Free TV for Canada by removing US-blocked Tubi and Samsung TV Plus (US) lists while keeping Pluto TV, Samsung TV Plus (CA/GB), Plex, Roku, Local Now, Xumo, Free-TV and iptv-org."
+  "version_code": 35,
+  "version_name": "2.13.9",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.9/GWS-Streamer-2.13.9.apk",
+  "sha256": "da1e2815e9a29c6fc62271baf97488a17aedb3e53441cb86b1c62d531ba62f51",
+  "notes": "Free TV now groups channels by source, and installing Free TV in Settings also unlocks Free VOD from Pluto TV and Internet Archive inside Movies and TV Shows. Active paid login required."
 }
