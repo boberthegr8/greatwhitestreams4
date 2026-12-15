@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 36,
-  "version_name": "2.13.10",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.10/GWS-Streamer-2.13.10.apk",
-  "sha256": "91a71858d1a9dd11352681ebf808eac8b05e7a850701cc8252683501384b12c6",
-  "notes": "Added an Android Settings shortcut under Settings -> Device for quick access to TV Wi-Fi, Bluetooth, and system settings."
+  "version_code": 37,
+  "version_name": "2.13.11",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.11/GWS-Streamer-2.13.11.apk",
+  "sha256": "664425b001830449e069a6228a16de461c01494db9e8bd759a82995c66af28c1",
+  "notes": "Higher UI density (Compact default) with new Settings -> Display size presets (Extra compact, Compact, Standard, Large), narrower sidebars, and smaller cleaner sidebar fonts."
 }
