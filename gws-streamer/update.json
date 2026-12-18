@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 37,
-  "version_name": "2.13.11",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.11/GWS-Streamer-2.13.11.apk",
-  "sha256": "664425b001830449e069a6228a16de461c01494db9e8bd759a82995c66af28c1",
-  "notes": "Higher UI density (Compact default) with new Settings -> Display size presets (Extra compact, Compact, Standard, Large), narrower sidebars, and smaller cleaner sidebar fonts."
+  "version_code": 38,
+  "version_name": "2.13.12",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.12/GWS-Streamer-2.13.12.apk",
+  "sha256": "8ae78f4beb581914d9aab0082a65397f10f9e75aeca378668ac88714fdcfea51",
+  "notes": "Fixed VOD remote controls on TV: D-pad now always opens rewind/fast-forward, play/pause, scrubbable progress bar, one-click aspect ratio, and playback settings."
 }
