@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 38,
-  "version_name": "2.13.12",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.12/GWS-Streamer-2.13.12.apk",
-  "sha256": "8ae78f4beb581914d9aab0082a65397f10f9e75aeca378668ac88714fdcfea51",
-  "notes": "Fixed VOD remote controls on TV: D-pad now always opens rewind/fast-forward, play/pause, scrubbable progress bar, one-click aspect ratio, and playback settings."
+  "version_code": 39,
+  "version_name": "2.13.13",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.13/GWS-Streamer-2.13.13.apk",
+  "sha256": "9d6f68db195ba127c16c79bea0e0e9e5cddf87bb925523e3fd6ca2374212cf93",
+  "notes": "Added direct Language / Audio switcher right next to Picture (Aspect) on the VOD playback bar, plus better multi-language audio detection and scrollable track menus."
 }
