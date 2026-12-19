@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 39,
-  "version_name": "2.13.13",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.13/GWS-Streamer-2.13.13.apk",
-  "sha256": "9d6f68db195ba127c16c79bea0e0e9e5cddf87bb925523e3fd6ca2374212cf93",
-  "notes": "Added direct Language / Audio switcher right next to Picture (Aspect) on the VOD playback bar, plus better multi-language audio detection and scrollable track menus."
+  "version_code": 40,
+  "version_name": "2.13.14",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.14/GWS-Streamer-2.13.14.apk",
+  "sha256": "d06de5db11deef53ef4f6137833a475f3ace2ffcddc84c575a480c3724d5887c",
+  "notes": "Added catch-up clock icons on channel names, 4K vs 1080p/720p/SD video resolution badges in movie details and player overlays, and a Live TV OK-button progress bar with scrubbable catch-up rewind."
 }
