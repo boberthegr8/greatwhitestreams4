@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 40,
-  "version_name": "2.13.14",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.13.14/GWS-Streamer-2.13.14.apk",
-  "sha256": "d06de5db11deef53ef4f6137833a475f3ace2ffcddc84c575a480c3724d5887c",
-  "notes": "Added catch-up clock icons on channel names, 4K vs 1080p/720p/SD video resolution badges in movie details and player overlays, and a Live TV OK-button progress bar with scrubbable catch-up rewind."
+  "version_code": 41,
+  "version_name": "2.14.0",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.14.0/GWS-Streamer-2.14.0.apk",
+  "sha256": "7dde40f1d4962bad4bff288a27c84de348e6ad5815a917e21dfbd2b7c582be6b",
+  "notes": "Complete Netflix-style VOD redesign: full-bleed live hero backdrop, 16:9 widescreen cards, Trending Movies & Shows, Trending Anime, Services (Netflix, Disney+, Apple TV+, Prime Video, Max, etc.), artwork-backed Genres, Franchises, and Recently Added."
 }
