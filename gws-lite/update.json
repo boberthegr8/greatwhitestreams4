@@ -1,0 +1,8 @@
+{
+  "package_name": "com.gwstreams.lite",
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-lite-latest/GWS-Lite.apk",
+  "sha256": "66efe77746e70a002046c224559605b700a336b0c7ec6c2abc28de0299d1e7ac",
+  "notes": "GWS Lite 1.0.0 — Mobile Android phone & tablet IPTV app with Netflix-style Home, Live TV Channels & EPG Guide toggle, and touch-first player."
+}
