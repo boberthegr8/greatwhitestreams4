@@ -1,0 +1,8 @@
+{
+  "package_name": "com.gwstreams.tvlaunch",
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-tv-launch-latest/GWS-TV-Launch.apk",
+  "sha256": "9a4bb288e841856b2b28e1d4c8a3c83936dcfd7e62ef6ec93ce96cb573dd5854",
+  "notes": "GWS TV Launch 1.0.0 — All-in-one Google TV launcher + full GWS Streamer 2.14.0 with Projectivy-style no-ADB Settings controls, Android Settings, and All Apps."
+}
