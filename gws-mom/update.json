@@ -1,0 +1,8 @@
+{
+  "package_name": "com.gwstreams.mom",
+  "version_code": 3,
+  "version_name": "1.2.0",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-mom-latest/GWS-Mom.apk",
+  "sha256": "e6a20588c147cea37c48aa428a557663db359737864ae1283d9eeaff15ea2d1e",
+  "notes": "TV 1.2.0 — Always-On captions (broadcast, auto-downloaded, free offline AI), Always-On no-ADB launcher, PIN-locked Settings (1234), 3-tab menu, yellow-on-black captions, calm auto-reconnect, and 9s banner."
+}
