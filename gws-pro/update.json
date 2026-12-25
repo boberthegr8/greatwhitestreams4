@@ -1,8 +1,8 @@
 {
-  "package_name": "com.gwstreams.pro",
-  "version_code": 1,
-  "version_name": "1.0.0",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-pro-latest/GWS-PRO.apk",
-  "sha256": "a6b8309adf8cbe3e77e2b88434ced3ab3c40459397185a4a4861fd4fa39a6318",
-  "notes": "GWS PRO 1.0.0 — Side-by-side fork with transparent bold left menu, top-right clock, Netflix-style VOD hub, Live TV progress bar & rewind, catch-up icons, and 4K badges."
+    "package_name":  "com.gwstreams.pro",
+    "version_code":  2,
+    "version_name":  "1.1.0",
+    "apk_url":  "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-pro-v1.1.0/GWS-PRO-1.1.0.apk",
+    "sha256":  "0d2674d4fbe95cd7d136c8ae48a36b756144aeb4377ff77b110e05a792531a20",
+    "notes":  "GWS PRO 1.1.0 - Removed left-hand menu for a full-bleed Netflix-style layout with small semi-transparent top icons (Home, Live TV, Movies, TV Shows, Search, Settings), full-bleed Movies and TV Shows hubs, and top-right clock."
 }
