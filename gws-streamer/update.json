@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 41,
-  "version_name": "2.14.0",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.14.0/GWS-Streamer-2.14.0.apk",
-  "sha256": "7dde40f1d4962bad4bff288a27c84de348e6ad5815a917e21dfbd2b7c582be6b",
-  "notes": "Complete Netflix-style VOD redesign: full-bleed live hero backdrop, 16:9 widescreen cards, Trending Movies & Shows, Trending Anime, Services (Netflix, Disney+, Apple TV+, Prime Video, Max, etc.), artwork-backed Genres, Franchises, and Recently Added."
+  "version_code": 42,
+  "version_name": "2.14.1",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.14.1/GWS-Streamer-2.14.1.apk",
+  "sha256": "c163661ba1925fef27bc78384d0269e70210f9c1b58820642235402557af5f30",
+  "notes": "Major buffering upgrade: true 2-minute movie & show pre-buffering, automatic movie reconnect at your exact timestamp if a stream drops, new Anti-Freeze buffer option for Live TV, and faster, more reliable OkHttp streaming."
 }
