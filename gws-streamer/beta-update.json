@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 42,
-  "version_name": "2.14.1",
+  "version_code": 43,
+  "version_name": "2.14.2",
   "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-beta/GWS-Streamer-Beta.apk",
-  "sha256": "c163661ba1925fef27bc78384d0269e70210f9c1b58820642235402557af5f30",
-  "notes": "Beta 2.14.1: 2-minute movie pre-buffer with safe Firestick RAM limits, automatic movie reconnect at exact timestamp, Live TV Anti-Freeze preset, OkHttp pooled connections with patient retries, and hidden Beta update channel."
+  "sha256": "dacdcc778775b7aea02a4cb41731f5b406b98e10b7beb4fbf9b4dadb810d7898",
+  "notes": "Beta 2.14.2: fixes 2.14.1 crash (restored proven HTTP stack & strict RAM buffer cap), keeps 2-minute movie pre-buffer, movie auto-reconnect, Live Anti-Freeze preset, patient retries, and Beta update channel."
 }
