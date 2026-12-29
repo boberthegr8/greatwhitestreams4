@@ -1,0 +1,8 @@
+{
+  "package_name": "com.gwstreams.beta",
+  "version_code": 1,
+  "version_name": "1.0.0-beta",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-beta-latest/GWS-Beta.apk",
+  "sha256": "463cb605031028be9625f5de9e81fca5ea8992da4fb5cee858ee9e1654cd08ca",
+  "notes": "GWS Beta 1.0.0-beta: 2-minute movie pre-buffer with strict safe RAM limits, VOD auto-reconnect, Live Anti-Freeze preset, patient retries, and built-in on-screen crash report."
+}
