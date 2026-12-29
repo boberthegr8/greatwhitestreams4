@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 45,
-  "version_name": "2.14.4-beta",
+  "version_code": 46,
+  "version_name": "2.14.5",
   "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-beta/GWS-Streamer-Beta.apk",
-  "sha256": "04515974cce689adf1f62b765ba0a2db5284f0db78f4177d4c97ae165c0893b0",
-  "notes": "Beta 2.14.4-beta: 2-minute movie pre-buffer with strict safe RAM limits, automatic movie reconnect at exact timestamp, Live TV Anti-Freeze preset, and patient retries on the proven HTTP stack."
+  "sha256": "72f3d2772d9bc0ce5baf87f91f6176096fcbd0e58b66f0d8acb3f9d52fbf1da3",
+  "notes": "Stability recovery release (2.14.5)."
 }
