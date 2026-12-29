@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 45,
-  "version_name": "2.14.4",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.14.4/GWS-Streamer-2.14.4.apk",
-  "sha256": "04515974cce689adf1f62b765ba0a2db5284f0db78f4177d4c97ae165c0893b0",
-  "notes": "Buffering & reliability upgrade: true 2-minute movie & show pre-buffering, automatic movie reconnect at your exact timestamp if a stream drops, new Anti-Freeze option for Live TV in Settings -> Buffer size, and patient retries on temporary server drops."
+  "version_code": 44,
+  "version_name": "2.14.3",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.14.3/GWS-Streamer-2.14.3.apk",
+  "sha256": "0ab50a0d8e523ea8f010e734ed940bd373d9b247e869223fa69bb275b18727e8",
+  "notes": "Stability maintenance update."
 }
