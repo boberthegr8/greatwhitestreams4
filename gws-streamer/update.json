@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.player",
-  "version_code": 44,
-  "version_name": "2.14.3",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.14.3/GWS-Streamer-2.14.3.apk",
-  "sha256": "0ab50a0d8e523ea8f010e734ed940bd373d9b247e869223fa69bb275b18727e8",
-  "notes": "Stability maintenance update."
+  "version_code": 46,
+  "version_name": "2.14.5",
+  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-streamer-v2.14.5/GWS-Streamer-2.14.5.apk",
+  "sha256": "72f3d2772d9bc0ce5baf87f91f6176096fcbd0e58b66f0d8acb3f9d52fbf1da3",
+  "notes": "Stability fix: restores proven playback and startup reliability."
 }
