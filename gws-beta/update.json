@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.3-beta",
+    "package_name":  "com.gwstreams.beta",
     "version_code":  4,
+    "version_name":  "1.0.3-beta",
     "apk_url":  "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-beta-latest/GWS-Beta.apk",
     "sha256":  "27aefeac0b9efa205d72916e78ee05620b134353cd8ccf3178596619c84b9f28",
-    "apk_size":  4849827,
     "notes":  "Deeper Fire TV VOD buffer (120 MB RAM + 120 MB background disk pre-downloader) and live Buf +Xm Ys readout on the movie bar."
 }
