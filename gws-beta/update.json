@@ -1,8 +1,8 @@
 {
-  "package_name": "com.gwstreams.beta",
-  "version_code": 3,
-  "version_name": "1.0.2-beta",
-  "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-beta-latest/GWS-Beta.apk",
-  "sha256": "2f4b37a62bb03d240aad530177f9f18887c7f294f4284c6e6573fb5a8c2868a9",
-  "notes": "All 5 speed & buffering upgrades: 200 MB disk movie cache (3-5 min pre-buffer), Live TS-to-HLS auto-fallback on stalls, Fast DNS (1.1.1.1 / 8.8.8.8) with Settings toggle, hardware decoder tuning, and faster downsampled posters/logos."
+    "version":  "1.0.3-beta",
+    "version_code":  4,
+    "apk_url":  "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-beta-latest/GWS-Beta.apk",
+    "sha256":  "27aefeac0b9efa205d72916e78ee05620b134353cd8ccf3178596619c84b9f28",
+    "apk_size":  4849827,
+    "notes":  "Deeper Fire TV VOD buffer (120 MB RAM + 120 MB background disk pre-downloader) and live Buf +Xm Ys readout on the movie bar."
 }
