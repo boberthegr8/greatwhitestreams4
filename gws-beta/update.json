@@ -1,8 +1,8 @@
 {
   "package_name": "com.gwstreams.beta",
-  "version_code": 1,
-  "version_name": "1.0.0-beta",
+  "version_code": 2,
+  "version_name": "1.0.1-beta",
   "apk_url": "https://github.com/boberthegr8/greatwhitestreams4/releases/download/gws-beta-latest/GWS-Beta.apk",
-  "sha256": "463cb605031028be9625f5de9e81fca5ea8992da4fb5cee858ee9e1654cd08ca",
-  "notes": "GWS Beta 1.0.0-beta: 2-minute movie pre-buffer with strict safe RAM limits, VOD auto-reconnect, Live Anti-Freeze preset, patient retries, and built-in on-screen crash report."
+  "sha256": "4750be65a8e595c1e64e15744c68bc11dd017bb9f111dcb5e31283b18131ec63",
+  "notes": "GWS Beta 1.0.1-beta: Fixes Fire TV startup VerifyError crash; includes 2-minute movie pre-buffer, movie auto-reconnect, Live Anti-Freeze preset, and patient retries."
 }
